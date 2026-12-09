@@ -1,6 +1,6 @@
 # SQL-Project
 DBMS project
-I've prepared a GitHub-ready README for your Group 7: Vehicle Rental Management System.
+We've prepared a GitHub-ready README for your Group 7: Vehicle Rental Management System.
 
 It includes:
 - Project overview and objectives
