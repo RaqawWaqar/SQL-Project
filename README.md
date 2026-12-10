@@ -99,7 +99,6 @@ The system supports four types of vehicles:
 
 ## 📁 Project Structure
 
-
 Vehicle-Rental-Management-System/
 │
 ├── README.md
@@ -107,7 +106,6 @@ Vehicle-Rental-Management-System/
 └── VehicleRentalDB-Project/
     │
     └── Vehicle-Rental-Management-System.sql
-
 
 ## 👥 Project Team Members & Contributions
 
