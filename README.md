@@ -117,13 +117,13 @@ This project was completed as a group project by the following members:
 | ---------------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | Waqar Kamal      | 2025152    | Creating the database, designing the five tables, defining constraints and relationships, and inserting initial sample data. |
 | Apurba Das       | 2025142    | Creating database indexes, executing SQL SELECT queries, displaying customer and vehicle information, and performing JOIN operations to retrieve rental booking details.                                                                               |
-| Musfiqur Rohoman | [ID]       | Executing SQL queries, JOIN operations, and designing the Entity Relationship (ER) Diagram.                                  |
+| Musfiqur Rohoman | [ID]       | Developed SQL queries for rental history, payment records, vehicle availability, revenue calculation, and frequently rented vehicle analysis.                                 |
 
 ### Individual Responsibilities
 
 - **Waqar Kamal – 2025152:** Responsible for creating the VehicleRentalDB database, designing and creating the five database tables (Customer, VehicleCategory, Vehicle, Rental, and Payment), defining primary keys, foreign keys, and other constraints, and inserting sample customer, vehicle category, and vehicle records into the database.
 - **Apurba Das– 2025142:** Responsible for creating database indexes to improve data retrieval efficiency, executing SQL SELECT queries to display customer information and vehicle categories, performing INNER JOIN operations to retrieve vehicle and rental booking information from multiple tables, and displaying rental start and expected return dates.
-- **Musfiqur Rohoman– [ID]\:** Responsible for executing SQL queries, creating indexes, performing JOIN operations, and designing the Entity Relationship (ER) Diagram.
+- **Musfiqur Rohoman– [ID]\:** Responsible for retrieving and analyzing rental and payment data, tracked vehicle availability, calculated total rental revenue, and identified the most frequently rented vehicles.
 
 ## 📌 Project Information
 
