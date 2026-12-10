@@ -90,16 +90,16 @@ The system supports four types of vehicles:
 ## 🚀 How to Run the Project
 
 1. Install MySQL 8.0 and open MySQL Workbench.
-2. Open the `Vehicle-Rental-Management-System.sql` file.
+2. Open the "Vehicle-Rental-Management-System.sql" file.
 3. Connect to your MySQL server.
 4. Execute the SQL script.
-5. The database `VehicleRentalDB` will be created.
+5. The database "VehicleRentalDB" will be created.
 6. The tables and sample data will be inserted.
 7. Run the SQL queries to view and manage the database information.
 
 ## 📁 Project Structure
 
-```text
+
 Vehicle-Rental-Management-System/
 │
 ├── README.md
@@ -107,7 +107,7 @@ Vehicle-Rental-Management-System/
 └── VehicleRentalDB-Project/
     │
     └── Vehicle-Rental-Management-System.sql
-```
+
 
 ## 👥 Project Team Members & Contributions
 
@@ -117,13 +117,13 @@ This project was completed as a group project by the following members:
 | ---------------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | Waqar Kamal      | 2025152    | Creating the database, designing the five tables, defining constraints and relationships, and inserting initial sample data. |
 | Apurba Das       | 2025142    | Creating database indexes, executing SQL SELECT queries, displaying customer and vehicle information, and performing JOIN operations to retrieve rental booking details.                                                                               |
-| Musfiqur Rohoman | [ID]       | Developed SQL queries for rental history, payment records, vehicle availability, revenue calculation, and frequently rented vehicle analysis.                                 |
+| Musfiqur Rohoman | 2025098       | Developed SQL queries for rental history, payment records, vehicle availability, revenue calculation, and frequently rented vehicle analysis.                                 |
 
 ### Individual Responsibilities
 
 - **Waqar Kamal – 2025152:** Responsible for creating the VehicleRentalDB database, designing and creating the five database tables (Customer, VehicleCategory, Vehicle, Rental, and Payment), defining primary keys, foreign keys, and other constraints, and inserting sample customer, vehicle category, and vehicle records into the database.
 - **Apurba Das– 2025142:** Responsible for creating database indexes to improve data retrieval efficiency, executing SQL SELECT queries to display customer information and vehicle categories, performing INNER JOIN operations to retrieve vehicle and rental booking information from multiple tables, and displaying rental start and expected return dates.
-- **Musfiqur Rohoman– [ID]\:** Responsible for retrieving and analyzing rental and payment data, tracked vehicle availability, calculated total rental revenue, and identified the most frequently rented vehicles.
+- **Musfiqur Rohoman– 2025098:** Responsible for retrieving and analyzing rental and payment data, tracked vehicle availability, calculated total rental revenue, and identified the most frequently rented vehicles.
 
 ## 📌 Project Information
 
