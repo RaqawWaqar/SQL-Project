@@ -98,7 +98,7 @@ The system supports four types of vehicles:
 7. Run the SQL queries to view and manage the database information.
 
 ## 📁 Project Structure
-
+```
 Vehicle-Rental-Management-System/
 │
 ├── README.md
@@ -106,7 +106,7 @@ Vehicle-Rental-Management-System/
 └── VehicleRentalDB-Project/
     │
     └── Vehicle-Rental-Management-System.sql
-
+```
 ## 👥 Project Team Members & Contributions
 
 This project was completed as a group project by the following members:
